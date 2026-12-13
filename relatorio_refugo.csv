@@ -1,5 +1,5 @@
-linha_montagem,total_produzido,total_refugo,taxa_refugo_pct
-Linha D,3130,115,3.67
-Linha C,5144,156,3.03
-Linha B,3995,100,2.5
-Linha A,4365,106,2.43
+linha_montagem,total_produzido,total_refugo,taxa_refugo_pct,status_refugo
+Linha D,3130,115,3.67,Atenção
+Linha C,5144,156,3.03,Atenção
+Linha B,3995,100,2.5,Atenção
+Linha A,4365,106,2.43,Atenção
